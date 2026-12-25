@@ -1,0 +1,6 @@
+{
+  "name": "Claude Studio",
+  "description": "A customizable Claude API workbench with system prompt variables, model parameters, extended thinking, tool definitions, streaming responses, side-by-side comparison, and live code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
